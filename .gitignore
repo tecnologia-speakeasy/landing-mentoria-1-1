@@ -36,6 +36,7 @@ yarn-error.log*
 
 # Datos personales — lista de correos de estudiantes (no subir)
 db/emails.csv
+/exports/
 
 # vercel
 .vercel
